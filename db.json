@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": "4",
+      "name": "Olivia ",
+      "email": "olivia.brown@example.com"
+    },
+    {
+      "id": "6",
+      "name": "Ava Wilson",
+      "email": "ava.wilson@example.com"
+    },
+    {
+      "id": "8",
+      "name": "Sophia",
+      "surname": "Anderson",
+      "email": "sophia.anderson@example.com"
+    },
+    {
+      "id": "0fdb874e-fde1-4630-8da6-180a7d632ecb",
+      "name": "მანაგაძე ციალა",
+      "email": "managadzetsiala@itvet.ge"
+    },
+    {
+      "id": "9cc7c7e0-56fd-43fb-8fb2-49f61f459b07",
+      "name": "Sophia Anderson",
+      "email": "sophia.anderson@example.com"
+    },
+    {
+      "id": "0cbf2ad9-d021-4b84-9e89-9fb598f76a1d",
+      "name": "test user",
+      "email": "managadzetsiala@itvet.ge"
+    }
+  ]
+}

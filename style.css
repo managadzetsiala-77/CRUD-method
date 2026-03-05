@@ -1,0 +1,235 @@
+:root {
+  /* Primary Colors */
+  --primary-color: #00695c;
+  --primary-dark: #0097a7;
+
+  /* Background Colors */
+  --bg-white: white;
+  --bg-light-gray: #f8f9fa;
+
+  /* Text Colors */
+  --text-dark: #333;
+  --text-medium: #666;
+  --text-light: #999;
+
+  /* Border Colors */
+  --border-light: #e0e0e0;
+
+  /* Button Colors */
+  --btn-secondary: #6c757d;
+  --btn-secondary-hover: #5a6268;
+  --btn-edit: #ffc107;
+  --btn-edit-hover: #e0a800;
+  --btn-delete: #dc3545;
+  --btn-delete-hover: #c82333;
+
+  /* Shadow Colors */
+  --shadow-dark: rgba(0, 0, 0, 0.2);
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-primary: rgba(102, 126, 234, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--bg-white);
+  border-radius: 10px;
+  box-shadow: 0 10px 40px var(--shadow-dark);
+  overflow: hidden;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--bg-white);
+  padding: 30px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.content {
+  padding: 30px;
+}
+
+.form-section {
+  background: var(--bg-light-gray);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.form-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--border-light);
+  border-radius: 6px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+  color: var(--bg-white);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px var(--shadow-primary);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary);
+  color: var(--bg-white);
+  margin-left: 10px;
+}
+
+.btn-secondary:hover {
+  background: var(--btn-secondary-hover);
+}
+
+.btn-edit {
+  background: var(--btn-edit);
+  color: var(--text-dark);
+  padding: 8px 15px;
+  font-size: 0.9em;
+}
+
+.btn-edit:hover {
+  background: var(--btn-edit-hover);
+}
+
+.btn-delete {
+  background: var(--btn-delete);
+  color: var(--bg-white);
+  padding: 8px 15px;
+  font-size: 0.9em;
+  margin-left: 10px;
+}
+
+.btn-delete:hover {
+  background: var(--btn-delete-hover);
+}
+
+.users-section h2 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.users-list {
+  list-style: none;
+}
+
+.user-item {
+  background: var(--bg-light-gray);
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s;
+  border-left: 4px solid var(--primary-color);
+}
+
+.user-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px var(--shadow-light);
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-size: 1.2em;
+  color: var(--text-dark);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.user-email {
+  color: var(--text-medium);
+  font-size: 0.95em;
+}
+
+.user-id {
+  color: var(--text-light);
+  font-size: 0.85em;
+  margin-top: 3px;
+}
+
+.user-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: var(--text-light);
+}
+
+.empty-state svg {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  opacity: 0.3;
+}
+
+#editFormSection {
+  display: none;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+}
